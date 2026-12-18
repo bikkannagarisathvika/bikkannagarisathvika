@@ -14,10 +14,6 @@
   Passionate about software development, problem-solving, and building practical technology solutions.
 </p>
 
-### Final-Year B.Tech Information Technology Student
-**Aspiring Software Engineer | Python Developer | Web Development Enthusiast**
-
-I am an Information Technology student passionate about software development, problem-solving, and building practical technology solutions.
 
 ## Professional Summary
 
