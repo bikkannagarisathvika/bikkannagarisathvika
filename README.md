@@ -1,10 +1,13 @@
-# Sathvika Reddy
+# Bikkannagari Sathvika Reddy
 
-### Final-Year B.Tech Information Technology Student | Aspiring Software Engineer
+<p align="center">
+  <img src="assets/profile.jpg" width="150" height="150" alt="Sathvika Reddy" />
+</p>
 
-I am a final-year Information Technology student interested in software development, problem-solving, and building practical technology solutions. I enjoy learning new technologies, exploring software engineering concepts, and developing applications that address real-world problems.
+### Final-Year B.Tech Information Technology Student
+**Aspiring Software Engineer | Python Developer | Web Development Enthusiast**
 
----
+I am an Information Technology student passionate about software development, problem-solving, and building practical technology solutions.
 
 ## Professional Summary
 
