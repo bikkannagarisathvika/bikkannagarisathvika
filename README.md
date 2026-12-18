@@ -1,7 +1,17 @@
 # Bikkannagari Sathvika Reddy
 
 <p align="center">
-  <img src="assets/profile.jpg" width="150" height="150" alt="Sathvika Reddy" />
+  <img src="assets/profile.jpg" alt="Bikkannagari Sathvika Reddy" width="160" height="160" style="border-radius: 50%;" />
+</p>
+
+<h3 align="center">Final-Year B.Tech Information Technology Student</h3>
+
+<p align="center">
+  <strong>Aspiring Software Engineer | Python Developer | Web Development Enthusiast</strong>
+</p>
+
+<p align="center">
+  Passionate about software development, problem-solving, and building practical technology solutions.
 </p>
 
 ### Final-Year B.Tech Information Technology Student
