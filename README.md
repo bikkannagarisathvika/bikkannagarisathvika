@@ -1,9 +1,5 @@
 # Bikkannagari Sathvika Reddy
 
-<p align="center">
-  <img src="sathvika.jpeg" alt="Bikkannagari Sathvika Reddy" width="160" height="160">
-</p>
-
 <h3 align="center">Final-Year B.Tech Information Technology Student</h3>
 
 <p align="center">
